@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknowns Battle Ground: PUBG",
+    "coverPhoto": "https://example.com/images/pubg.png",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Call of Duty: Warzone",
+    "coverPhoto": "https://example.com/images/warzone.png",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/warzone",
+    "description": "Warzone delivers intense combat in a massive free-to-play battle royale experience.",
+    "ratings": "4.6",
+    "developer": "Infinity Ward"
+  },
+  {
+    "id": "3",
+    "title": "Valorant",
+    "coverPhoto": "https://example.com/images/valorant.png",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant is a tactical shooter where precision and strategy decide every round.",
+    "ratings": "4.7",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "4",
+    "title": "Apex Legends",
+    "coverPhoto": "https://example.com/images/apex.png",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "A fast-paced hero shooter featuring squads of unique characters competing for glory.",
+    "ratings": "4.6",
+    "developer": "Respawn Entertainment"
+  },
+  {
+    "id": "5",
+    "title": "Counter-Strike 2",
+    "coverPhoto": "https://example.com/images/cs2.png",
+    "category": "FPS",
+    "downloadLink": "https://store.steampowered.com/app/730/CounterStrike_2/",
+    "description": "A modern update to the classic tactical shooter featuring enhanced visuals and precision gameplay.",
+    "ratings": "4.8",
+    "developer": "Valve"
+  },
+  {
+    "id": "6",
+    "title": "Fortnite",
+    "coverPhoto": "https://example.com/images/fortnite.png",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite/",
+    "description": "A creative battle royale game where players build, fight, and survive in colorful arenas.",
+    "ratings": "4.5",
+    "developer": "Epic Games"
+  },
+  {
+    "id": "7",
+    "title": "Minecraft",
+    "coverPhoto": "https://example.com/images/minecraft.png",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "A sandbox game that lets players build, explore, and survive in infinite blocky worlds.",
+    "ratings": "4.9",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": "8",
+    "title": "Red Dead Redemption 2",
+    "coverPhoto": "https://example.com/images/rdr2.png",
+    "category": "Adventure",
+    "downloadLink": "https://www.rockstargames.com/reddeadredemption2",
+    "description": "An open-world adventure following an outlaw's life in the final days of the Wild West.",
+    "ratings": "4.9",
+    "developer": "Rockstar Games"
+  },
+  {
+    "id": "9",
+    "title": "Grand Theft Auto V",
+    "coverPhoto": "https://example.com/images/gtav.png",
+    "category": "Action",
+    "downloadLink": "https://www.rockstargames.com/V/",
+    "description": "An open-world action-adventure game set in Los Santos, full of crime, chaos, and freedom.",
+    "ratings": "4.8",
+    "developer": "Rockstar Games"
+  },
+  {
+    "id": "10",
+    "title": "The Witcher 3: Wild Hunt",
+    "coverPhoto": "https://example.com/images/witcher3.png",
+    "category": "RPG",
+    "downloadLink": "https://thewitcher.com/en/witcher3",
+    "description": "A story-driven RPG set in a fantasy world filled with monsters, magic, and moral choices.",
+    "ratings": "4.9",
+    "developer": "CD Projekt Red"
+  },
+  {
+    "id": "11",
+    "title": "Cyberpunk 2077",
+    "coverPhoto": "https://example.com/images/cyberpunk.png",
+    "category": "RPG",
+    "downloadLink": "https://www.cyberpunk.net/",
+    "description": "A futuristic open-world RPG set in a neon-filled city where technology defines humanity.",
+    "ratings": "4.3",
+    "developer": "CD Projekt Red"
+  },
+  {
+    "id": "12",
+    "title": "Elden Ring",
+    "coverPhoto": "https://example.com/images/eldenring.png",
+    "category": "Action RPG",
+    "downloadLink": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
+    "description": "An epic fantasy RPG featuring vast exploration, challenging battles, and deep lore.",
+    "ratings": "4.9",
+    "developer": "FromSoftware"
+  },
+  {
+    "id": "13",
+    "title": "Hollow Knight",
+    "coverPhoto": "https://example.com/images/hollowknight.png",
+    "category": "Adventure",
+    "downloadLink": "https://store.steampowered.com/app/367520/Hollow_Knight/",
+    "description": "A beautifully hand-drawn indie adventure set in a mysterious underground world.",
+    "ratings": "4.8",
+    "developer": "Team Cherry"
+  },
+  {
+    "id": "14",
+    "title": "Stardew Valley",
+    "coverPhoto": "https://example.com/images/stardewvalley.png",
+    "category": "Simulation",
+    "downloadLink": "https://www.stardewvalley.net/",
+    "description": "A relaxing farming and life simulation game filled with exploration and relationships.",
+    "ratings": "4.9",
+    "developer": "ConcernedApe"
+  },
+  {
+    "id": "15",
+    "title": "Assassin’s Creed Valhalla",
+    "coverPhoto": "https://example.com/images/valhalla.png",
+    "category": "Action",
+    "downloadLink": "https://www.ubisoft.com/game/assassins-creed/valhalla",
+    "description": "Live the epic Viking saga exploring and conquering the lands of England.",
+    "ratings": "4.6",
+    "developer": "Ubisoft"
+  },
+  {
+    "id": "16",
+    "title": "God of War",
+    "coverPhoto": "https://example.com/images/godofwar.png",
+    "category": "Action",
+    "downloadLink": "https://store.steampowered.com/app/1593500/God_of_War/",
+    "description": "Kratos and his son Atreus embark on a mythic journey through the Norse realms.",
+    "ratings": "4.9",
+    "developer": "Santa Monica Studio"
+  },
+  {
+    "id": "17",
+    "title": "Forza Horizon 5",
+    "coverPhoto": "https://example.com/images/forza.png",
+    "category": "Racing",
+    "downloadLink": "https://forza.net/horizon",
+    "description": "A visually stunning open-world racing game set in the diverse landscapes of Mexico.",
+    "ratings": "4.9",
+    "developer": "Playground Games"
+  },
+  {
+    "id": "18",
+    "title": "No Man’s Sky",
+    "coverPhoto": "https://example.com/images/nomanssky.png",
+    "category": "Exploration",
+    "downloadLink": "https://www.nomanssky.com/",
+    "description": "Explore infinite procedurally generated worlds full of life, adventure, and mystery.",
+    "ratings": "4.4",
+    "developer": "Hello Games"
+  },
+  {
+    "id": "19",
+    "title": "Rainbow Six Siege",
+    "coverPhoto": "https://example.com/images/r6s.png",
+    "category": "Tactical Shooter",
+    "downloadLink": "https://www.ubisoft.com/game/rainbow-six/siege",
+    "description": "A tactical team-based shooter focused on strategy, destruction, and precision.",
+    "ratings": "4.5",
+    "developer": "Ubisoft"
+  },
+  {
+    "id": "20",
+    "title": "League of Legends",
+    "coverPhoto": "https://example.com/images/lol.png",
+    "category": "MOBA",
+    "downloadLink": "https://www.leagueoflegends.com/",
+    "description": "A fast-paced MOBA game where players battle as champions in 5v5 strategic combat.",
+    "ratings": "4.7",
+    "developer": "Riot Games"
+  }
+]
