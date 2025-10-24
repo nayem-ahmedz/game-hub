@@ -1,13 +1,19 @@
 import { Link } from 'react-router';
 import Logo from '../../assets/logo.png';
-import { useState } from 'react';
+import { useContext } from 'react';
+import AuthContext from '../../context/AuthContext';
 export default function Header() {
-    const [loggedin, setLoggedIn] = useState(true);
+    const {user, logoutUser} = useContext(AuthContext);
     const links = <>
         <li><Link to='/about'>About</Link></li>
         <li><Link to='/contact'>Contact</Link></li>
         <li><Link to='/others'>Others</Link></li>
     </>
+    const handleLogout = () => {
+        logoutUser()
+            .then(() => console.log('logout succesfull'))
+            .catch(error => console.log(error.message));
+    }
     return (
         <header className="bg-base-100 shadow-sm">
             <section className="navbar containerr">
@@ -34,12 +40,12 @@ export default function Header() {
                 <div className="navbar-end">
                     <div className='flex items-center gap-4'>
                         {
-                            loggedin ? <><div className="avatar">
+                            user ? <><div className="avatar">
                                 <div className="ring-primary ring-offset-base-100 w-12 rounded-full ring-2 ring-offset-2">
                                     <img src="https://img.daisyui.com/images/profile/demo/spiderperson@192.webp" />
                                 </div>
                             </div>
-                            <button className='btn btn-error btn-outline' onClick={() => setLoggedIn(false)}>Logout</button></> : <>
+                            <button className='btn btn-error btn-outline' onClick={handleLogout}>Logout</button></> : <>
                                 <Link to='/auth/login' className="btn btn-ghost">Login</Link>
                                 <Link to='/auth/register' className="btn btn-primary btn-outline">Register</Link>
                             </>
