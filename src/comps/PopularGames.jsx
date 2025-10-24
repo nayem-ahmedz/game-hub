@@ -1,24 +1,21 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router";
 
 function Card({game}) {
     return (
         <Link to={`/game-details/${game.id}`}>
-            <div className="card bg-base-100 shadow-sm">
+            <div className="card bg-base-100 shadow-sm h-full">
                 <figure>
                     <img
-                        src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-                        alt="Shoes" />
+                        src={game.coverPhoto} alt={game.title} />
                 </figure>
-                <div className="card-body">
+                <div className="card-body p-4 md:p-6">
                     <h2 className="card-title">
-                        Card Title
-                        <div className="badge badge-secondary">NEW</div>
+                        <span className="text-xl lg:text-2xl">{ game.title }</span>
+                        <div className="badge badge-secondary">{game.category}</div>
                     </h2>
-                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-                    <div className="card-actions justify-end">
-                        <div className="badge badge-outline">Fashion</div>
-                        <div className="badge badge-outline">Products</div>
-                    </div>
+                    <p className="text-base font-medium">By {game.developer}</p>
+                    <p>{game.description}</p>
                 </div>
             </div>
         </Link>
@@ -26,14 +23,20 @@ function Card({game}) {
 }
 
 export default function PopularGames() {
-    const games = [
-        {id: 1}, {id: 2}, {id: 3}
-    ]
+    const [games, setGames] = useState([]);
+    useEffect(() => {
+        fetch('/data/games.json')
+            .then(res => res.json())
+            .then(data => {
+                const popular = [...data].sort((a, b) => b.ratings - a.ratings).slice(0, 3);
+                setGames(popular);
+            })
+    }, []);
     return (
         <section className="py-10">
-            <h2 className="text-center text-3xl mb-3">Popular Games</h2>
-            <p className="text-center">Check out the best games having higher ratings from world top gamers</p>
-            <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-5 p-4">
+            <h2 className="text-center text-3xl font-semibold mb-3">Popular Games</h2>
+            <p className="text-center mb-4">Check out the best games having higher ratings from world top gamers</p>
+            <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 p-4">
                 {
                     games.map(game => <Card key={game.id} game={game} />)
                 }

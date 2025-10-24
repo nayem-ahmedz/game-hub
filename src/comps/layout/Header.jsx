@@ -39,12 +39,11 @@ export default function Header() {
                                     <img src="https://img.daisyui.com/images/profile/demo/spiderperson@192.webp" />
                                 </div>
                             </div>
-                            <button className='btn btn-error btn-outline' onClick={() => setLoggedIn(false)}>Logout</button></> : <><Link to='/auth/login' className="btn">Login</Link>
-                            <Link to='/auth/register' className="btn">Register</Link></>
+                            <button className='btn btn-error btn-outline' onClick={() => setLoggedIn(false)}>Logout</button></> : <>
+                                <Link to='/auth/login' className="btn btn-ghost">Login</Link>
+                                <Link to='/auth/register' className="btn btn-primary btn-outline">Register</Link>
+                            </>
                         }
-                    </div>
-                    <div>
-
                     </div>
                 </div>
             </section>

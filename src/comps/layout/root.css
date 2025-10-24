@@ -1,6 +1,7 @@
 body {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
+  background-color: #eee;
 }
 .containerr{
   max-width: 1440px;

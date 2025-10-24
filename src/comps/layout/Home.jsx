@@ -1,4 +1,5 @@
 import Banner from "../Banner";
+import NewsLetter from "../NewsLetter";
 import PopularGames from "../PopularGames";
 
 export default function Home(){
@@ -6,6 +7,7 @@ export default function Home(){
         <>
             <Banner />
             <PopularGames />
+            <NewsLetter />
         </>
     );
 }

@@ -2,9 +2,9 @@
   {
     "id": "1",
     "title": "Player Unknowns Battle Ground: PUBG",
-    "coverPhoto": "https://example.com/images/pubg.png",
+    "coverPhoto": "https://cdn1.epicgames.com/spt-assets/53ec4985296b4facbe3a8d8d019afba9/pubg-battlegrounds-19vwb.jpg",
     "category": "FPS",
-    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "downloadLink": "https://pubg.com/en/events/g-dragonxpubg",
     "description": "PUBG is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
     "ratings": "4.5",
     "developer": "Krafton"
@@ -12,7 +12,7 @@
   {
     "id": "2",
     "title": "Call of Duty: Warzone",
-    "coverPhoto": "https://example.com/images/warzone.png",
+    "coverPhoto": "https://i.ytimg.com/vi/TidXGyzxT8c/maxresdefault.jpg",
     "category": "FPS",
     "downloadLink": "https://www.callofduty.com/warzone",
     "description": "Warzone delivers intense combat in a massive free-to-play battle royale experience.",
@@ -22,7 +22,7 @@
   {
     "id": "3",
     "title": "Valorant",
-    "coverPhoto": "https://example.com/images/valorant.png",
+    "coverPhoto": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0616/42ffcaaafd23dcd2e9b63e0b8e3246ac5c83cd54173e58d9.jpg",
     "category": "FPS",
     "downloadLink": "https://playvalorant.com/",
     "description": "Valorant is a tactical shooter where precision and strategy decide every round.",
@@ -32,7 +32,7 @@
   {
     "id": "4",
     "title": "Apex Legends",
-    "coverPhoto": "https://example.com/images/apex.png",
+    "coverPhoto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172470/f002ac48d98f501231e7d8bd3cc418b65c8d511a/capsule_616x353.jpg?t=1754578148",
     "category": "Battle Royale",
     "downloadLink": "https://www.ea.com/games/apex-legends",
     "description": "A fast-paced hero shooter featuring squads of unique characters competing for glory.",
@@ -42,7 +42,7 @@
   {
     "id": "5",
     "title": "Counter-Strike 2",
-    "coverPhoto": "https://example.com/images/cs2.png",
+    "coverPhoto": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/capsule_616x353.jpg?t=1749053861",
     "category": "FPS",
     "downloadLink": "https://store.steampowered.com/app/730/CounterStrike_2/",
     "description": "A modern update to the classic tactical shooter featuring enhanced visuals and precision gameplay.",
@@ -52,7 +52,7 @@
   {
     "id": "6",
     "title": "Fortnite",
-    "coverPhoto": "https://example.com/images/fortnite.png",
+    "coverPhoto": "https://i.ytimg.com/vi/SPqQhAk6QmM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDvWiuyuyKRjCxSSebVJyO3YhWyQQ",
     "category": "Battle Royale",
     "downloadLink": "https://www.epicgames.com/fortnite/",
     "description": "A creative battle royale game where players build, fight, and survive in colorful arenas.",
@@ -62,7 +62,7 @@
   {
     "id": "7",
     "title": "Minecraft",
-    "coverPhoto": "https://example.com/images/minecraft.png",
+    "coverPhoto": "https://img-eshop.cdn.nintendo.net/i/0a33bcaba879403460afe2ff2aafaaefeede964e0fc11a430f71077867cc87f1.jpg",
     "category": "Sandbox",
     "downloadLink": "https://www.minecraft.net/",
     "description": "A sandbox game that lets players build, explore, and survive in infinite blocky worlds.",
@@ -72,7 +72,7 @@
   {
     "id": "8",
     "title": "Red Dead Redemption 2",
-    "coverPhoto": "https://example.com/images/rdr2.png",
+    "coverPhoto": "https://i.ytimg.com/vi/eaW0tYpxyp0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDfZCf-3KxB5YOHfSmdTCSK7OubhQ",
     "category": "Adventure",
     "downloadLink": "https://www.rockstargames.com/reddeadredemption2",
     "description": "An open-world adventure following an outlaw's life in the final days of the Wild West.",
@@ -82,7 +82,7 @@
   {
     "id": "9",
     "title": "Grand Theft Auto V",
-    "coverPhoto": "https://example.com/images/gtav.png",
+    "coverPhoto": "https://fotografias-neox.atresmedia.com/clipping/cmsimages02/2018/03/22/214242C7-0A58-4B9D-AA24-7E92E1C31C94/98.jpg?crop=1920,1080,x0,y0&width=1900&height=1069&optimize=high&format=webply",
     "category": "Action",
     "downloadLink": "https://www.rockstargames.com/V/",
     "description": "An open-world action-adventure game set in Los Santos, full of crime, chaos, and freedom.",
@@ -92,7 +92,7 @@
   {
     "id": "10",
     "title": "The Witcher 3: Wild Hunt",
-    "coverPhoto": "https://example.com/images/witcher3.png",
+    "coverPhoto": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/ss_0901e64e9d4b8ebaea8348c194e7a3644d2d832d.1920x1080.jpg?t=1761131270",
     "category": "RPG",
     "downloadLink": "https://thewitcher.com/en/witcher3",
     "description": "A story-driven RPG set in a fantasy world filled with monsters, magic, and moral choices.",
@@ -102,7 +102,7 @@
   {
     "id": "11",
     "title": "Cyberpunk 2077",
-    "coverPhoto": "https://example.com/images/cyberpunk.png",
+    "coverPhoto": "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/1000002644.jpg",
     "category": "RPG",
     "downloadLink": "https://www.cyberpunk.net/",
     "description": "A futuristic open-world RPG set in a neon-filled city where technology defines humanity.",
@@ -112,7 +112,7 @@
   {
     "id": "12",
     "title": "Elden Ring",
-    "coverPhoto": "https://example.com/images/eldenring.png",
+    "coverPhoto": "https://i.ytimg.com/vi/Djtsw5k_DNc/maxresdefault.jpg",
     "category": "Action RPG",
     "downloadLink": "https://store.steampowered.com/app/1245620/ELDEN_RING/",
     "description": "An epic fantasy RPG featuring vast exploration, challenging battles, and deep lore.",
@@ -122,7 +122,7 @@
   {
     "id": "13",
     "title": "Hollow Knight",
-    "coverPhoto": "https://example.com/images/hollowknight.png",
+    "coverPhoto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQKmZdkw7WQnsCH3P1gRsabLeKg4sNqyBKWg&s",
     "category": "Adventure",
     "downloadLink": "https://store.steampowered.com/app/367520/Hollow_Knight/",
     "description": "A beautifully hand-drawn indie adventure set in a mysterious underground world.",
@@ -132,7 +132,7 @@
   {
     "id": "14",
     "title": "Stardew Valley",
-    "coverPhoto": "https://example.com/images/stardewvalley.png",
+    "coverPhoto": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1754692865",
     "category": "Simulation",
     "downloadLink": "https://www.stardewvalley.net/",
     "description": "A relaxing farming and life simulation game filled with exploration and relationships.",
@@ -141,8 +141,8 @@
   },
   {
     "id": "15",
-    "title": "Assassin’s Creed Valhalla",
-    "coverPhoto": "https://example.com/images/valhalla.png",
+    "title": "Assassin's Creed Valhalla",
+    "coverPhoto": "https://techarx.com/wp-content/uploads/2020/11/maxresdefault-1.jpg",
     "category": "Action",
     "downloadLink": "https://www.ubisoft.com/game/assassins-creed/valhalla",
     "description": "Live the epic Viking saga exploring and conquering the lands of England.",
@@ -152,7 +152,7 @@
   {
     "id": "16",
     "title": "God of War",
-    "coverPhoto": "https://example.com/images/godofwar.png",
+    "coverPhoto": "https://gaming-cdn.com/images/products/7325/orig/god-of-war-pc-game-steam-europe-cover.jpg?v=1744715989",
     "category": "Action",
     "downloadLink": "https://store.steampowered.com/app/1593500/God_of_War/",
     "description": "Kratos and his son Atreus embark on a mythic journey through the Norse realms.",
@@ -162,7 +162,7 @@
   {
     "id": "17",
     "title": "Forza Horizon 5",
-    "coverPhoto": "https://example.com/images/forza.png",
+    "coverPhoto": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc3/forza_horizon_5_ray_tracing_dlss.jpeg",
     "category": "Racing",
     "downloadLink": "https://forza.net/horizon",
     "description": "A visually stunning open-world racing game set in the diverse landscapes of Mexico.",
@@ -171,8 +171,8 @@
   },
   {
     "id": "18",
-    "title": "No Man’s Sky",
-    "coverPhoto": "https://example.com/images/nomanssky.png",
+    "title": "No Man's Sky",
+    "coverPhoto": "https://i.ytimg.com/vi/eglHSBBprE0/maxresdefault.jpg",
     "category": "Exploration",
     "downloadLink": "https://www.nomanssky.com/",
     "description": "Explore infinite procedurally generated worlds full of life, adventure, and mystery.",
@@ -182,7 +182,7 @@
   {
     "id": "19",
     "title": "Rainbow Six Siege",
-    "coverPhoto": "https://example.com/images/r6s.png",
+    "coverPhoto": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/4IZecJyhvcIUxxu0Rd1vjX/99fe1a724d46a4d9ca70c76c7a78496f/r6s-homepage-meta__1_.jpg",
     "category": "Tactical Shooter",
     "downloadLink": "https://www.ubisoft.com/game/rainbow-six/siege",
     "description": "A tactical team-based shooter focused on strategy, destruction, and precision.",
@@ -192,7 +192,7 @@
   {
     "id": "20",
     "title": "League of Legends",
-    "coverPhoto": "https://example.com/images/lol.png",
+    "coverPhoto": "https://gaming-cdn.com/images/products/9456/616x353/league-of-legends-pc-game-cover.jpg?v=1747212286",
     "category": "MOBA",
     "downloadLink": "https://www.leagueoflegends.com/",
     "description": "A fast-paced MOBA game where players battle as champions in 5v5 strategic combat.",
