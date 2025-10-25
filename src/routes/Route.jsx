@@ -1,9 +1,9 @@
 import { createBrowserRouter } from "react-router";
 import { lazy } from "react";
 import Root from "../comps/layout/Root";
-import Home from "../comps/layout/Home";
 import AuthLayout from '../comps/auth/AuthLayout';
 // lazy loading component
+const Home = lazy(() => import('../comps/layout/Home'));
 const NoPage = lazy(() => import('../pages/NoPage'));
 const Login = lazy(() => import('../comps/auth/Login'));
 const Register = lazy(() => import('../comps/auth/Register'));
@@ -11,8 +11,9 @@ const GameDetails = lazy(() => import('../pages/GameDetails'));
 const Dashboard = lazy(() => import('../pages/Dashboard'));
 const AllGames = lazy(() => import('../pages/AllGames'));
 const About = lazy(() => import('../pages/About'));
+const MyProfile = lazy(() => import('../pages/MyProfile'));
+const EditProfile = lazy(() => import('../pages/EditProfile'));
 import PrivateRoute from "./PrivateRoute";
-import Loading from "../comps/utils/Loading";
 import SuspenseWrapper from "../comps/utils/SuspenseWrapper";
 
 export const router = createBrowserRouter([
@@ -20,7 +21,7 @@ export const router = createBrowserRouter([
         path: '/',
         Component: Root,
         children: [
-            { index: true, Component: Home },
+            { index: true, element: <SuspenseWrapper><Home /></SuspenseWrapper> },
             { 
                 path: '/auth',
                 Component: AuthLayout,
@@ -30,6 +31,7 @@ export const router = createBrowserRouter([
                     { path: 'register', element: <SuspenseWrapper><Register /></SuspenseWrapper> }
                 ]
             },
+            { path: '/my-profile', element: <PrivateRoute> <SuspenseWrapper><MyProfile /></SuspenseWrapper> </PrivateRoute> },
             { path: '/about-us', element: <SuspenseWrapper><About /></SuspenseWrapper>},
             { 
                 path: '/game-details',
@@ -38,7 +40,8 @@ export const router = createBrowserRouter([
             },
             { path: '/game-details/:id', element: <PrivateRoute> <SuspenseWrapper><GameDetails /></SuspenseWrapper> </PrivateRoute> },
             { path: '/dashboard', element: <PrivateRoute> <SuspenseWrapper><Dashboard /></SuspenseWrapper> </PrivateRoute> },
-            { path: '/*', element: <SuspenseWrapper><NoPage /></SuspenseWrapper> }
+            { path: '/*', element: <SuspenseWrapper><NoPage /></SuspenseWrapper> },
+            { path: '/my-profile/edit', element: <PrivateRoute> <SuspenseWrapper><EditProfile /></SuspenseWrapper> </PrivateRoute> }
         ]
     }
 ]);
