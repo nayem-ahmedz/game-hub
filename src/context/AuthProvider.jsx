@@ -1,11 +1,10 @@
 import { useEffect, useState } from "react";
 import AuthContext from "./AuthContext";
-import { createUserWithEmailAndPassword, onAuthStateChanged, signInWithEmailAndPassword, signOut, updateProfile } from "firebase/auth";
+import { createUserWithEmailAndPassword, GoogleAuthProvider, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
 import { auth } from "../firebase/firebase.init";
 
 export default function AuthProvider({children}){
     const [currentUser, setCurrentUser] = useState(null);
-    console.log(currentUser);
     const [loading, setLoading] = useState(true);
     // functions for create user and update name, photoUrl
     function createUser(email, password){
@@ -35,13 +34,21 @@ export default function AuthProvider({children}){
     function logoutUser(){
         return signOut(auth);
     }
+    // continue with google
+    const googleProvider = new GoogleAuthProvider();
+    function continueWithGoogle(){
+        return signInWithPopup(auth, googleProvider);
+    }
+
+    // setting up all context in a object
     const AuthInfo = {
         currentUser,
         createUser,
         updateUserProfile,
         loginUser,
         logoutUser,
-        loading
+        loading,
+        continueWithGoogle
     }
     return(
         <AuthContext value={AuthInfo}>

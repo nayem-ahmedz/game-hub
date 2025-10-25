@@ -18,6 +18,7 @@ Responsive for mobile, tablet, laptop and desktop PC
 - React Router
 - Sweetalert2
 - React Toastify
+- React Icons
 
 ## Project Timeline
 - created on 22 Oct 2025

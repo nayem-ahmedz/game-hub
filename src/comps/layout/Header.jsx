@@ -8,9 +8,9 @@ import { toast } from 'react-toastify';
 export default function Header() {
     const { currentUser, logoutUser, loading } = useContext(AuthContext);
     const links = <>
-        <li><Link to='/about'>About</Link></li>
-        <li><Link to='/contact'>Contact</Link></li>
-        <li><Link to='/others'>Others</Link></li>
+        <li><Link to='/dashboard'>Dashboard</Link></li>
+        <li><Link to='/game-details'>All Games</Link></li>
+        <li><Link to='/about-us'>About Us</Link></li>
     </>
     const handleLogout = () => {
         Swal.fire({
