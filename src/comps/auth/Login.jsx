@@ -1,22 +1,24 @@
-import { useContext, useState } from "react";
+import { useContext, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import AuthContext from "../../context/AuthContext";
 import { toast } from "react-toastify";
+import { motion } from "motion/react";
 
 export default function Login() {
     const [error, setError] = useState('');
-    const {loginUser, continueWithGoogle} = useContext(AuthContext);
+    const { loginUser, continueWithGoogle } = useContext(AuthContext);
+    const emailRef = useRef();
     const navigate = useNavigate();
-    function handleLogin(e){
+    function handleLogin(e) {
         e.preventDefault();
         const email = e.target.email.value.trim();
         const password = e.target.password.value.trim();
         setError('');
         const regexUpLow = /^(?=.*[a-z])(?=.*[A-Z]).+$/;
-        if(password.length < 6){
+        if (password.length < 6) {
             setError('Password should be atleast 6 characters!');
             return;
-        } else if(!regexUpLow.test(password)){
+        } else if (!regexUpLow.test(password)) {
             setError('Atleast one uppercase and lowercase required');
             return;
         }
@@ -39,16 +41,21 @@ export default function Login() {
     return (
         <section className="hero min-h-[80vh]">
             <div className="hero-content w-full">
-                <div className="card bg-base-100 w-full max-w-sm shadow-2xl">
+                <motion.div
+                    className="card bg-base-100 w-full max-w-sm shadow-2xl"
+                    initial={{ opacity: 0, y: -20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5 }}
+                >
                     <div className="card-body rounded-2xl">
                         <h1 className="text-4xl font-semibold my-3 text-center">Welcome Back!</h1>
                         <form onSubmit={handleLogin}>
                             <fieldset className="fieldset">
                                 <label className="label">Email</label>
-                                <input type="email" className="input w-full placeholder:opacity-50" placeholder="Email" name='email' required />
+                                <input type="email" ref={emailRef} className="input w-full placeholder:opacity-50" placeholder="Email" name='email' required />
                                 <label className="label">Password</label>
                                 <input type="password" className="input w-full placeholder:opacity-50" placeholder="Password" name='password' required />
-                                <div><a className="link link-hover">Forgot password?</a></div>
+                                <div><button onClick={() => navigate('/auth/forgot-password', { state: { email: emailRef.current.value } })} className="link link-hover">Forgot password?</button></div>
                                 {
                                     error && <p className="text-base text-red-400 ">{error}</p>
                                 }
@@ -63,7 +70,7 @@ export default function Login() {
                         </button>
                         <p className="text-sm mt-2">New Here ? <Link to='/auth/register' className="underline">Register</Link></p>
                     </div>
-                </div>
+                </motion.div>
             </div>
         </section>
     );

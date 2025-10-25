@@ -19,10 +19,14 @@ Responsive for mobile, tablet, laptop and desktop PC
 - Sweetalert2
 - React Toastify
 - React Icons
+- Motion
 
 ## Project Timeline
 - created on 22 Oct 2025
-- completed on --
-- last updated on --
+- completed on 25 Oct 2025
+- last updated on 25 Oct 2025
+
+## live link
+https://game-hubz.netlify.app/
 
 Feel free to contact for any query!

@@ -13,8 +13,8 @@ export default function PopularGames() {
     }, []);
     return (
         <section className="py-10">
-            <h2 className="text-center text-3xl font-semibold mb-3">Popular Games</h2>
-            <p className="text-center mb-4">Check out the best games having higher ratings from world top gamers</p>
+            <h2 className="text-center text-3xl font-semibold mb-3 text-neutral">Popular Games</h2>
+            <p className="text-center mb-4 text-neutral">Check out the best games having higher ratings from world top gamers</p>
             <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 p-4">
                 {
                     games.map(game => <GameCard key={game.id} game={game} />)

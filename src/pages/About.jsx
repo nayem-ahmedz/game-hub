@@ -3,18 +3,18 @@ import { SiDaisyui, SiFirebase, SiTailwindcss } from "react-icons/si";
 
 export default function About() {
     const developerName = "Nayem Ahmed";
-    const githubLink = "https://github.com/nayem-ahmedz"; // Replace with your GitHub
-    const linkedinLink = "https://www.linkedin.com/in/nayem-ahmedz/"; // Replace with your LinkedIn
+    const githubLink = "https://github.com/nayem-ahmedz";
+    const linkedinLink = "https://www.linkedin.com/in/nayem-ahmedz/";
     const portfolioLink = "https://nayem-ahmed.vercel.app/";
     return (
         <section className="py-10">
             <div className="hero mx-auto rounded-lg mb-12">
                 <div className="hero-content text-center">
-                    <div className="max-w-3xl">
+                    <div className="max-w-3xl text-neutral">
                         <h1 className="text-3xl md:text-5xl font-bold mb-4">
                             About GameHub
                         </h1>
-                        <p className="text-xl md:text-2xl font-light opacity-90 animate__animated animate__fadeInUp">
+                        <p className="text-xl md:text-2xl font-light opacity-90">
                             Your ultimate guide to the world of video games. Discover, track, and explore.
                         </p>
                     </div>

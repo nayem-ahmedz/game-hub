@@ -9,7 +9,7 @@ export default function Dashboard() {
         <>
             <div className="hero py-10">
                 <div className="hero-content text-center">
-                    <div className="max-w-md">
+                    <div className="max-w-md text-neutral">
                         <h3 className="text-2xl">Hello there!</h3>
                         <h1 className="text-4xl font-bold">{currentUser ? currentUser.displayName : 'Guest'}</h1>
                         <p className="py-6">Ready to start playing your favourite games?</p>

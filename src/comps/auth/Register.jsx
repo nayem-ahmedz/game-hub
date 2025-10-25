@@ -2,6 +2,7 @@ import { useContext, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import AuthContext from "../../context/AuthContext";
 import Swal from "sweetalert2";
+import { motion } from "motion/react";
 
 export default function Register() {
     const [error, setError] = useState('');
@@ -20,15 +21,15 @@ export default function Register() {
             confirmButtonText: 'Dashboard',
             cancelButtonText: 'Explore Games'
         })
-        .then(result => {
-            if (result.isConfirmed) {
-                navigate('/dashboard');
-            } else if (result.dismiss === Swal.DismissReason.cancel) {
-                navigate('/game-details');
-            } else if (result.dismiss === Swal.DismissReason.close) {
-                navigate('/');
-            }
-        });
+            .then(result => {
+                if (result.isConfirmed) {
+                    navigate('/dashboard');
+                } else if (result.dismiss === Swal.DismissReason.cancel) {
+                    navigate('/game-details');
+                } else if (result.dismiss === Swal.DismissReason.close) {
+                    navigate('/');
+                }
+            });
     }
     // email and password register
     const handleRegister = (e) => {
@@ -66,14 +67,19 @@ export default function Register() {
     return (
         <section className="hero min-h-[80vh] py-0">
             <div className="hero-content flex-col lg:flex-row-reverse md:gap-10 w-auto">
-                <div className="text-center lg:text-left lg:shrink-0">
+                <div className="text-center lg:text-left lg:shrink-0 text-neutral">
                     <h1 className="text-3xl md:text-5xl font-bold">Welcome to GameHub!</h1>
                     <h3 className="text-2xl text-center py-3">Create your Free Account</h3>
                     <p className="pb-3 text-center">
                         to access top games, save your progress and many more
                     </p>
                 </div>
-                <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                <motion.div
+                    className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl"
+                    initial={{ opacity: 0, y: -20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5 }}
+                >
                     <div className="card-body">
                         <form onSubmit={handleRegister}>
                             <fieldset className="fieldset">
@@ -99,7 +105,7 @@ export default function Register() {
                         </button>
                         <p className="text-sm mt-2">Already Have a account ? <Link to='/auth/login' className="underline">Login</Link></p>
                     </div>
-                </div>
+                </motion.div>
             </div>
         </section>
     );
