@@ -1,11 +1,13 @@
 import { useContext, useState } from "react";
 import { Link, useNavigate } from "react-router";
 import AuthContext from "../../context/AuthContext";
+import { toast } from "react-toastify";
+import Swal from "sweetalert2";
 
 export default function Register() {
     const [error, setError] = useState('');
     const [success, setSuccess] = useState('');
-    const {createUser, updateUserProfile} = useContext(AuthContext);
+    const { createUser, updateUserProfile } = useContext(AuthContext);
     const navigate = useNavigate();
     const handleRegister = (e) => {
         e.preventDefault();
@@ -16,10 +18,10 @@ export default function Register() {
         setError('');
         // form validation
         const regexUpLow = /^(?=.*[a-z])(?=.*[A-Z]).+$/;
-        if(password.length < 6){
+        if (password.length < 6) {
             setError('Password should be atleast 6 characters!');
             return;
-        } else if(!regexUpLow.test(password)){
+        } else if (!regexUpLow.test(password)) {
             setError('Atleast one uppercase and lowercase required');
             return;
         }
@@ -27,8 +29,28 @@ export default function Register() {
         createUser(email, password)
             .then(userCredential => {
                 e.target.reset();
-                updateUserProfile(userCredential.user, {displayName, photoURL})
-                    .then(() => navigate('/auth/login'))
+                updateUserProfile(userCredential.user, { displayName, photoURL })
+                    .then(() => {
+                        Swal.fire({
+                            title: `<h2>Welcome ${displayName.split(' ')[0]}</h2>`,
+                            icon: 'success',
+                            html: `<h3>You have succesfully created your account</h3>`,
+                            showCloseButton: true,
+                            showCancelButton: true,
+                            focusConfirm: false,
+                            confirmButtonText: 'Go to Home',
+                            cancelButtonText: 'Explore Games'
+                        })
+                        .then(result => {
+                            if(result.isConfirmed){
+                                navigate('/');
+                            } else if(result.dismiss === Swal.DismissReason.cancel){
+                                navigate('/all-games');
+                            } else if(result.dismiss === Swal.DismissReason.close){
+                                navigate('/');
+                            }
+                        });
+                    })
                     .catch(error => setError(error.message));
             })
             .catch(error => setError(error.message));

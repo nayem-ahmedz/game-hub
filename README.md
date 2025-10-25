@@ -16,6 +16,8 @@ Responsive for mobile, tablet, laptop and desktop PC
 ## Used Tools and others
 - Google Fonts API
 - React Router
+- Sweetalert2
+- React Toastify
 
 ## Project Timeline
 - created on 22 Oct 2025

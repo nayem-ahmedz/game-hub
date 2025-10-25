@@ -4,7 +4,9 @@ import { createUserWithEmailAndPassword, onAuthStateChanged, signInWithEmailAndP
 import { auth } from "../firebase/firebase.init";
 
 export default function AuthProvider({children}){
-    const [user, setUser] = useState(null);
+    const [currentUser, setCurrentUser] = useState(null);
+    console.log(currentUser);
+    const [loading, setLoading] = useState(true);
     // functions for create user and update name, photoUrl
     function createUser(email, password){
         return createUserWithEmailAndPassword(auth, email, password);
@@ -16,34 +18,30 @@ export default function AuthProvider({children}){
     function loginUser(email, password){
         return signInWithEmailAndPassword(auth, email, password);
     }
-    // manage user state
-    function manageUser(){
-        return onAuthStateChanged(auth, (user) => {
+    // manage user state / observer
+    useEffect(() => {
+        const unsubscribe = onAuthStateChanged(auth,  (user) => {
             if(user){
-                console.log('user is signed in');
-                setUser(user);
+                setCurrentUser(user);
+                setLoading(false);
             } else{
-                console.log('user is signed out');
-                setUser(null);
+                setCurrentUser(null);
+                setLoading(false);
             }
-        })
-    }
+        });
+        return () => unsubscribe();
+    }, []);
     // handle Logout
     function logoutUser(){
         return signOut(auth);
     }
-    useEffect(() => {
-        const unsubscribe = manageUser();
-        return () => unsubscribe();
-    }, []);
     const AuthInfo = {
-        user,
-        setUser,
+        currentUser,
         createUser,
         updateUserProfile,
         loginUser,
-        manageUser,
-        logoutUser
+        logoutUser,
+        loading
     }
     return(
         <AuthContext value={AuthInfo}>

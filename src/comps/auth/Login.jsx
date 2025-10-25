@@ -1,10 +1,12 @@
 import { useContext, useState } from "react";
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import AuthContext from "../../context/AuthContext";
+import { toast } from "react-toastify";
 
 export default function Login() {
     const [error, setError] = useState('');
-    const {loginUser, manageUser} = useContext(AuthContext);
+    const {loginUser} = useContext(AuthContext);
+    const navigate = useNavigate();
     function handleLogin(e){
         e.preventDefault();
         const email = e.target.email.value.trim();
@@ -21,10 +23,10 @@ export default function Login() {
         loginUser(email, password)
             .then(userCredintial => {
                 e.target.reset();
-                console.log(userCredintial);
-                manageUser();
+                toast.success(`Welcome ${userCredintial.user.displayName}`);
+                navigate('/');
             })
-            .catch(error => console.log(error.message));
+            .catch(error => setError(error.message));
     }
     return (
         <section className="hero min-h-[80vh]">

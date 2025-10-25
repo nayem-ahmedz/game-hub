@@ -3,6 +3,7 @@ import './root.css';
 import Header from './Header';
 import Footer from './Footer';
 import AuthProvider from '../../context/AuthProvider';
+import MyToastContainer from '../utils/MyToastContainer';
 
 export default function Root() {
     return (
@@ -12,6 +13,7 @@ export default function Root() {
                 <Outlet />
             </main>
             <Footer />
+            <MyToastContainer />
         </AuthProvider>
     );
 }
