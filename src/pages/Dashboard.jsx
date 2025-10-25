@@ -7,6 +7,7 @@ export default function Dashboard() {
     const {currentUser} = useContext(AuthContext);
     return (
         <>
+            <title>Dashboard</title>
             <div className="hero py-10">
                 <div className="hero-content text-center">
                     <div className="max-w-md text-neutral">

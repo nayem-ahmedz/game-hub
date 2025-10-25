@@ -12,6 +12,7 @@ export default function GameDetails() {
     }
     return (
         <section className="hero min-h-screen" style={{ backgroundImage: `url(${game.coverPhoto})`, }}>
+            <title>Game Details</title>
             <div className="hero-overlay"></div>
             <div className="hero-content flex-col lg:flex-row lg:*:w-1/2">
                 <div>

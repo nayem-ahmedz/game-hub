@@ -8,6 +8,7 @@ export default function About() {
     const portfolioLink = "https://nayem-ahmed.vercel.app/";
     return (
         <section className="py-10">
+            <title>About Us</title>
             <div className="hero mx-auto rounded-lg mb-12">
                 <div className="hero-content text-center">
                     <div className="max-w-3xl text-neutral">

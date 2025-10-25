@@ -40,6 +40,7 @@ export default function Login() {
     }
     return (
         <section className="hero min-h-[80vh]">
+            <title>Login</title>
             <div className="hero-content w-full">
                 <motion.div
                     className="card bg-base-100 w-full max-w-sm shadow-2xl"

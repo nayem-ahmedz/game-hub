@@ -6,6 +6,7 @@ export default function MyProfile() {
     const { currentUser } = useContext(AuthContext);
     return (
         <section className="hero py-10">
+            <title>User Profile</title>
             <div className="hero-content flex-col lg:flex-row lg:*:w-1/2">
                 <div>
                     <div className="avatar w-full justify-center">

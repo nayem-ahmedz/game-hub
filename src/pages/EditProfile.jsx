@@ -39,6 +39,7 @@ export default function EditProfile() {
     return (
         <section className="hero py-10">
             <title>Edit Profile</title>
+            <title>Edit Profile</title>
             <div className="hero-content flex-col lg:flex-row lg:*:w-1/2">
                 <div className="flex justify-center items-center">
                     <FaUserEdit className="text-9xl" />

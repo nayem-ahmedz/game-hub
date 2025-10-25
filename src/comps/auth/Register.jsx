@@ -66,6 +66,7 @@ export default function Register() {
     }
     return (
         <section className="hero min-h-[80vh] py-0">
+            <title>Register</title>
             <div className="hero-content flex-col lg:flex-row-reverse md:gap-10 w-auto">
                 <div className="text-center lg:text-left lg:shrink-0 text-neutral">
                     <h1 className="text-3xl md:text-5xl font-bold">Welcome to GameHub!</h1>
