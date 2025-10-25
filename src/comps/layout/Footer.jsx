@@ -25,7 +25,7 @@ export default function Footer() {
                     <h6 className="footer-title">Products</h6>
                     <Link to='/game-details' className="link link-hover">All Games</Link>
                     <Link to='/' className="link link-hover">Popular Games</Link>
-                    <Link to='/' className="link link-hover">New Updates</Link>
+                    <Link to='/updates' className="link link-hover">New Updates</Link>
                 </nav>
                 <nav>
                     <h6 className="footer-title">Developer Info</h6>
